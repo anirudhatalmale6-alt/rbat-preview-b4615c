@@ -308,3 +308,4 @@ section.soft{background:var(--soft)}
 @media (max-width:1020px){.ba{grid-template-columns:1fr 1fr}.ba-text{grid-column:1/-1}}
 @media (max-width:600px){.ba-text{padding:26px 22px}.ba-text h3{font-size:32px}}
 .about .pic img{height:auto}
+.about .pic img.natural{aspect-ratio:auto;height:auto}
