@@ -290,3 +290,7 @@ section.soft{background:var(--soft)}
 
 .pro-photos figure.slot{margin:0;border:0;background:#ddd}
 .pro-photos figure.slot img{display:block}
+
+.gallery.g6{grid-template-columns:repeat(3,1fr)}
+.gallery.g6 figure{aspect-ratio:4/3.6}
+@media (max-width:1020px){.gallery.g6{grid-template-columns:1fr 1fr}}
