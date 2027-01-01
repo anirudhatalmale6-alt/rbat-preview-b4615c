@@ -287,3 +287,6 @@ section.soft{background:var(--soft)}
   .callbar{grid-template-columns:1fr 1fr 1fr}
   .callbar a.cb-wa{background:#25d366;color:#0b3d1f}
 }
+
+.pro-photos figure.slot{margin:0;border:0;background:#ddd}
+.pro-photos figure.slot img{display:block}
